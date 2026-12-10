@@ -1,7 +1,7 @@
 {
     "scheme_code": "118950",
     "source_url": "https://groww.in/mutual-funds/hdfc-focused-fund-direct-growth",
-    "last_updated": "09-Dec-2026",
+    "last_updated": "10-Dec-2026",
     "sections": {
         "Core Details": {
             "Fund Name": "HDFC Focused Fund Direct Growth",
@@ -9,8 +9,8 @@
             "Fund Manager": "Vinay Kulkarni",
             "Category": "Equity - Focused",
             "Benchmark": "NIFTY 500 Total Return Index",
-            "AUM (Assets Under Management)": "₹26955.9 Crores",
-            "Latest NAV": "₹291.626 (As of 09-Dec-2026)"
+            "AUM (Assets Under Management)": "₹30230.02 Crores",
+            "Latest NAV": "₹289.621 (As of 10-Dec-2026)"
         },
         "Fees and Constraints": {
             "Expense Ratio": "0.82%",
@@ -24,22 +24,22 @@
             "Minimum Lumpsum Investment": "₹100"
         },
         "Return Statistics": {
-            "1Y Return": "7.27%",
-            "3Y Return": "15.41%",
-            "5Y Return": "18.8%",
+            "1Y Return": "8.12%",
+            "3Y Return": "15.58%",
+            "5Y Return": "18.85%",
             "All Time Return": "11.42%"
         },
         "Top Holdings": {
-            "ICICI Bank Ltd": "9.54%",
-            "HDFC Bank Ltd": "8.42%",
-            "Kotak Mahindra Bank Ltd": "7.62%",
-            "Zomato Ltd": "5.49%",
-            "Axis Bank Ltd": "5.24%",
-            "State Bank of India": "5.04%",
-            "Repo": "4.85%",
-            "Sun Pharmaceutical Industries Ltd": "3.98%",
-            "Interglobe Aviation Ltd": "3.86%",
-            "Bharti Airtel Ltd": "3.6%"
+            "ICICI Bank Ltd": "10.1%",
+            "HDFC Bank Ltd": "9.48%",
+            "Repo": "8.72%",
+            "Kotak Mahindra Bank Ltd": "7.53%",
+            "Zomato Ltd": "5.44%",
+            "Axis Bank Ltd": "4.63%",
+            "State Bank of India": "4.1%",
+            "Interglobe Aviation Ltd": "4.07%",
+            "Sun Pharmaceutical Industries Ltd": "3.95%",
+            "Aster DM Healthcare Ltd": "3.49%"
         }
     }
 }
